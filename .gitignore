@@ -1,0 +1,12 @@
+# Godot generated data
+.godot/
+.import/
+export_presets.local.cfg
+*.translation
+# Local logs, editor/OS files, and distribution archives
+*.log
+*.tmp
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/
